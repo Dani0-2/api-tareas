@@ -13,3 +13,6 @@ cd api-tareas
 node index.js
 ```
 El script hace uso de 4 peticiones HTTP para crear un CRUD basico utilizando la libreria express de javascript.
+
+# Cambios
+El script ahora hace uso del archivo tareas.json para guardar las tareas de manera local.
